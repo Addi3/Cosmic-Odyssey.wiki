@@ -1,7 +1,6 @@
 Welcome to the 
 
-![wiki](https://github.com/user-attachments/assets/2947b38c-d819-4fe4-a02c-e6ba9da4c26d)
-
+![cowlogo](https://github.com/user-attachments/assets/faf4b73b-981c-479d-83eb-2967e8de2870)
 
 
 ## IMPORTANT NOTES:
