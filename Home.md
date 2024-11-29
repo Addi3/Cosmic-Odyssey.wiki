@@ -12,8 +12,6 @@
 
 - Addie: Main Dev
 
-- [SWD Team](https://swdteam.com): DWCM Tardis Exterior
-
 - [MakeTendo](https://www.youtube.com/@Maketendo): Logo (background)
 -------
 ## Distrebution Rights:
