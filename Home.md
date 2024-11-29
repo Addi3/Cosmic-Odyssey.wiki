@@ -14,9 +14,9 @@
 
 - [MakeTendo](https://www.youtube.com/@Maketendo): Logo (background)
 
-- [dwcm](https://www.reddit.com/r/doctorwhoclientmod/): DWCM (interior / exterior)
+- [DWCM](https://www.reddit.com/r/doctorwhoclientmod/): DWCM (interior / exterior)
 
-- [tardim](https://www.planetminecraft.com/project/tardim---time-and-relative-dimension-in-minecraft/): Tardim (exterior)
+- [Tardim](https://www.planetminecraft.com/project/tardim---time-and-relative-dimension-in-minecraft/): Tardim (exterior)
 -------
 ## Distrebution Rights:
 You are able to download this mod ONLY! on modrinth. If it appears on any other mod page, please inform Addi3 [HERE](https://discord.com/invite/cRPjGDy37p) as this is an unofficial download and will be taken down!
