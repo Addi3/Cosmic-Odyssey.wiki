@@ -6,7 +6,7 @@
 
 - To activate a control `by default` use left click
 - To deactivate a control `by default` use right click
-- For emissive (glowing) textures use the latest version of [Continuity](https://modrinth.com/mod/continuity/versions) that is the same minecraft version that the datapack is made for
+- I highly recommend that you use the latest version of [Continuity](https://modrinth.com/mod/continuity/versions) that is the same minecraft version that the datapack is made for
 ----------
 ### Credits
 
