@@ -7,6 +7,7 @@
 - To activate a control `by default` use left click
 - To deactivate a control `by default` use right click
 - ### I highly recommend that you use the latest version of [Continuity](https://modrinth.com/mod/continuity/versions) that is the same minecraft version that the datapack is made for!
+- Check out the official youtube channel > [https://www.youtube.com/@cosmic_odyssey_official](https://www.youtube.com/@cosmic_odyssey_official)
 ----------
 ### Credits
 
