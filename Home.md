@@ -18,6 +18,8 @@
 - [DWCM](https://www.reddit.com/r/doctorwhoclientmod/): DWCM (interior / exterior)
 
 - [Tardim](https://www.planetminecraft.com/project/tardim---time-and-relative-dimension-in-minecraft/): Tardim (exterior)
+
+- Red Panda (aoldclassicaccount) - Ghost Busters Tardis Sfx's
 -------
 ## Distribution Rights:
 You are able to download this mod ONLY on modrinth. If it appears on any other mod page, please inform Addi3 [HERE](https://discord.com/invite/cRPjGDy37p) as this is an unofficial download and will be taken down!
