@@ -5,4 +5,6 @@ This is my first proper datapack that i've ever made (apart from small test pack
 
 Also a little note, remember that i am one person making all of this stuff by my self, i do get little help here and there but nothing major. I wont say names but some people tend to say stuff that is really demotivating and not to sound snobby but just remember that one day i could turn around and remove everything from my pages and never make stuff again but hopefully i never get to that point. There is also a lot of personal stuff that has happened recently that i wont discuss online but making this stuff helps a lot (it is also the reason i started making datapack stuff so ig its good in some ways). Anyway, there is not set release date for 0.3 yet as i have just started working on it, some good news it that im managing to get a lot of stuff done each day so hopefully it should be out by mid 2025 (this may change if anything ends up happening in my life, yes i have one lol) 
 
+UPDATE: im working on other stuff rn :>
+
 ### thank you for reading this long message - Addie
